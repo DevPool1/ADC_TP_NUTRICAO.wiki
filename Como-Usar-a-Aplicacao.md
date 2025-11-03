@@ -1,5 +1,3 @@
-# Como Usar a Aplicação
-
 Esta página serve como um guia de utilizador para correr e interagir com o NutriApp.
 
 ### 1. Instalação e Execução
