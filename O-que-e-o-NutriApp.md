@@ -1,5 +1,3 @@
-# O que é o NutriApp?
-
 O NutriApp é uma aplicação de **consola de texto**, desenvolvida inteiramente em **Python**[cite: 37, 38], desenhada para ser uma ferramenta simples e eficaz de monitorização nutricional.
 
 O objetivo principal é permitir que um utilizador registe, consulte, atualize e apague informações sobre os alimentos que consome e as suas refeições diárias.
