@@ -8,7 +8,6 @@ Esta Wiki serve como documentação central do projeto, detalhando tudo desde a 
 
 * **1. Visão Geral do Projeto**
     * [O que é o NutriApp?](./O-que-e-o-NutriApp)
-    * [O Problema que Resolvemos](./O-Problema-que-Resolvemos)
 * **2. Documentação Técnica**
     * [Arquitetura e Tecnologia (Como foi feito?)](./Arquitetura-e-Tecnologia)
     * [Estrutura de Pastas do Projeto](./Estrutura-de-Pastas-do-Projeto)
