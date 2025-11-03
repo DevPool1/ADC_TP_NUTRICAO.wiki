@@ -1,5 +1,3 @@
-# 🗃️ Esquema da Base de Dados (SQLite)
-
 Esta página descreve o esquema da nossa base de dados SQLite, conforme recomendado para a documentação da Wiki. O ficheiro da base de dados localiza-se em `data/nutricao.db`.
 
 ### Tabela: `users`
