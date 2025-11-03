@@ -19,6 +19,7 @@ A aplicação foi desenhada para funcionar diretamente da consola.
 Ao executar "main.py", será apresentado um menu principal na consola. A navegação é feita através da introdução de números (ex: 1, 2, 3...) para escolher as opções.
 
 ![Fluxo da Consola](diagrama_fluxo_app.png)
+Figura 1 - Diagrama de fluxo do utilizador
 
 
 ### 3. Guia de Funcionalidades
