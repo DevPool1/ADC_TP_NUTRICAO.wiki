@@ -9,10 +9,10 @@ Esta Wiki serve como documentação central do projeto, detalhando tudo desde a 
 * **1. Visão Geral do Projeto**
     * [O que é o NutriApp?](./O-que-e-o-NutriApp)
 * **2. Documentação Técnica**
-    * [Arquitetura e Tecnologia (Como foi feito?)](./Arquitetura-e-Tecnologia)
+    * [Arquitetura e Tecnologia](./Arquitetura-e-Tecnologia)
     * [Estrutura de Pastas do Projeto](./Estrutura-de-Pastas-do-Projeto)
     * [Esquema da Base de Dados (SQLite)](./Esquema-da-Base-de-Dados-SQLite)
 * **3. Guia de Utilização**
-    * [Como Usar a Aplicação (Instalação e Funcionalidades)](./Como-Usar-a-Aplicacao)
+    * [Como Usar a Aplicação](./Como-Usar-a-Aplicacao)
 * **4. Gestão do Projeto (ADC)**
-    * [Fluxo de Trabalho Git (Git Workflow)](./Fluxo-de-Trabalho-Git)
+    * [Fluxo de Trabalho Git](./Fluxo-de-Trabalho-Git)
