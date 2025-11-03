@@ -6,7 +6,7 @@ Esta página detalha a estrutura de pastas do projeto, conforme recomendado para
 ├── data/              \# Onde a base de dados SQLite será armazenada
 │   └── nutricao.db
 ├── src/               \# Todo o código fonte Python
-│   ├── **init**.py
+│   ├── __init__.py
 │   ├── main.py        \# Ponto de entrada da aplicação (interface de consola)
 │   ├── database.py    \# Funções para interagir com a BD (conexão, queries)
 │   ├── models.py      \# Funções de CRUD (ex: register\_user, add\_food)
