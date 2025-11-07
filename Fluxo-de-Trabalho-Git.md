@@ -20,7 +20,7 @@ Convenção de Nomes: Os ramos devem ter o prefixo feature/
 Exemplo: feature/user-registration
 ```
 
-### 3. Processo
+### Processo
 
 Este é o ciclo de vida de cada funcionalidade:
 
