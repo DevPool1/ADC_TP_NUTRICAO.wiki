@@ -6,7 +6,7 @@ A aplicação foi desenhada para funcionar diretamente da consola.
 
 1.  **Clonar o Repositório:**
     ```bash
-    git clone [https://github.com/DevPool1/ADC_TP_NUTRICAO.git](https://github.com/DevPool1/ADC_TP_NUTRICAO.git)
+    git clone https://github.com/DevPool1/ADC_TP_NUTRICAO
     cd ADC_TP_NUTRICAO
     ```
 2.  **Executar a Aplicação:**
