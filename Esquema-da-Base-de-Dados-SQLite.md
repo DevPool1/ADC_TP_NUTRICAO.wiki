@@ -12,6 +12,8 @@ Armazena a informação de login e perfil dos utilizadores.
 | `peso_kg` | REAL | Peso atual (ex: 70.5) |
 | `altura_cm` | INTEGER | Altura em centímetros (ex: 175) |
 | `objetivo_calorias` | INTEGER | Meta diária de calorias |
+| `role` | TEXT | Nivel de acesso do utilizador |
+
 
 ### Tabela: `alimentos`
 
@@ -21,10 +23,10 @@ A nossa base de dados de referência para os alimentos.
 | :--- | :--- | :--- |
 | `alimento_id` | INTEGER | Chave Primária, Auto-incremento |
 | `nome` | TEXT | Único, Não Nulo (ex: "Maçã") |
-| `calorias_100g` | INTEGER | Calorias |
-| `proteinas_100g` | INTEGER | Proteínas |
-| `hidratos_100g` | INTEGER | Hidratos de Carbono |
-| `gorduras_100g` | INTEGER | Gorduras |
+| `calorias` | INTEGER | Calorias |
+| `proteinas` | INTEGER | Proteínas |
+| `hidratos` | INTEGER | Hidratos de Carbono |
+| `gorduras` | INTEGER | Gorduras |
 
 ### Tabela: `registos_diarios`
 
