@@ -14,9 +14,19 @@ Esta secção detalha as escolhas técnicas feitas para o desenvolvimento do Nut
 * **Controlo de Versões (Git):** A avaliação valoriza o uso de Git. Por isso, seguimos um fluxo de trabalho (Gitflow) baseado em ramos (`main`, `develop`, `feature/*`), com todo o trabalho a ser integrado via **Pull Requests**.
 * **Documentação:** Esta Wiki e as *docstrings* no código fonte cumprem os requisitos de documentação do TP2.
 
-### 4. Estrutura de Código (Ver páginas específicas)
+---
+### 4. Arquitetura do Código (Separação de Responsabilidades)
 
-Para manter o código limpo e organizado, a aplicação é separada por responsabilidades:
+Para manter o código limpo e organizado, a aplicação é separada por responsabilidades (um padrão semelhante a *Model-View-Controller*):
+
+* **Controlador (`main.py`):** É o ponto de entrada que gere o estado da aplicação (ex: `user_logado`) e decide que menus mostrar ou que funções CRUD chamar.
+* **View (`menus.py`):** Responsável por **toda** a interação com o utilizador. Imprime os menus, recebe o `input()` e não contém lógica de negócio. (Este ficheiro foi criado na refatoração para limpar o `main.py`).
+* **Model (CRUD e Classes):**
+    * Os ficheiros `crud_alimentos.py`, `crud_login.py` e `crud_registos.py` contêm toda a lógica de negócio e as *queries* SQL, comunicando com a base de dados.
+    * As classes `User` e `Admin` (`user.py`, `admin.py`) definem a estrutura dos dados (POO) e centralizam regras de negócio (como o cálculo do IMC ou a validação de dados de perfil).
+* **Utilitários (`utils.py`):** Funções genéricas usadas em todo o projeto, como o *hashing* de passwords (SHA-256) e a limpeza do ecrã.
+
+Para uma visão detalhada da estrutura de pastas e da base de dados, consulta:
 
 * **Ver:** [Estrutura de Pastas do Projeto](./Estrutura-de-Pastas-do-Projeto)
 * **Ver:** [Esquema da Base de Dados (SQLite)](./Esquema-da-Base-de-Dados-SQLite)

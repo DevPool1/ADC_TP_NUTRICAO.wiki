@@ -4,7 +4,32 @@ Este projeto é um trabalho prático para a Unidade Curricular de Ambientes de D
 
 Esta Wiki serve como documentação central do projeto, detalhando tudo desde a sua concepção até ao seu funcionamento técnico e guia de utilização.
 
-## Navegação da Wiki
+---
+
+## 🚀 Destaques da Wiki
+
+Guias rápidos para te ajudar a encontrar o que precisas:
+
+* **És um utilizador ?**
+    * Vê o nosso [**Guia de Utilização**](./Como-Usar-a-Aplicacao) para um tutorial passo-a-passo.
+
+* **És um programador da equipa?**
+    * Começa pelo nosso [**Guia do Programador**](./Guia-do-Programador).
+    * Consulta o [**Fluxo de Trabalho Git**](./Fluxo-de-Trabalho-Git) antes de fazeres *commits*.
+
+---
+
+## 🗺️ Fluxo Principal da Aplicação
+
+Este diagrama mostra o fluxo de navegação da consola, desde o login até às operações CRUD.
+
+![Fluxo da Consola](diagrama_fluxo_app.png)
+
+---
+
+## 📚 Navegação Completa da Wiki
+
+Aqui podes ver todas as páginas de documentação do projeto.
 
 * **1. Visão Geral do Projeto**
     * [O que é o NutriApp?](./O-que-e-o-NutriApp)
@@ -12,7 +37,9 @@ Esta Wiki serve como documentação central do projeto, detalhando tudo desde a 
     * [Arquitetura e Tecnologia](./Arquitetura-e-Tecnologia)
     * [Estrutura de Pastas do Projeto](./Estrutura-de-Pastas-do-Projeto)
     * [Esquema da Base de Dados (SQLite)](./Esquema-da-Base-de-Dados-SQLite)
-* **3. Guia de Utilização**
+* **3. Guias de Utilização**
     * [Como Usar a Aplicação](./Como-Usar-a-Aplicacao)
+    * [Guia do Programador](./Guia-do-Programador)
 * **4. Gestão do Projeto (ADC)**
     * [Fluxo de Trabalho Git](./Fluxo-de-Trabalho-Git)
+    * [Backlog do Produto (User Stories)](./Backlog-do-Produto-(User-Stories))
