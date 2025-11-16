@@ -19,14 +19,6 @@ Guias rápidos para te ajudar a encontrar o que precisas:
 
 ---
 
-## 🗺️ Fluxo Principal da Aplicação
-
-Este diagrama mostra o fluxo de navegação da consola, desde o login até às operações CRUD.
-
-![Fluxo da Consola](diagrama_fluxo_app.png)
-
----
-
 ## 📚 Navegação Completa da Wiki
 
 Aqui podes ver todas as páginas de documentação do projeto.
