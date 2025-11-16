@@ -24,9 +24,9 @@ A nossa base de dados de referência para os alimentos.
 | `alimento_id` | INTEGER | Chave Primária, Auto-incremento |
 | `nome` | TEXT | Único, Não Nulo (ex: "Maçã") |
 | `calorias` | INTEGER | Calorias |
-| `proteinas` | INTEGER | Proteínas |
-| `hidratos` | INTEGER | Hidratos de Carbono |
-| `gorduras` | INTEGER | Gorduras |
+| `proteinas` | REAL | Proteínas (por 100g) |
+| `hidratos` | REAL | Hidratos de Carbono (por 100g) |
+| `gorduras` | REAL | Gorduras (por 100g) |
 
 ### Tabela: `registos_diarios`
 
