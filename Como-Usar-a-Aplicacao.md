@@ -6,7 +6,7 @@ A aplicação foi desenhada para funcionar diretamente da consola.
 
 1.  **Clonar o Repositório:**
     ```bash
-    git clone [https://github.com/DevPool1/ADC_TP_NUTRICAO.git](https://github.com/DevPool1/ADC_TP_NUTRICAO.git)
+    git clone https://github.com/DevPool1/ADC_TP_NUTRICAO
     cd ADC_TP_NUTRICAO
     ```
 2.  **Executar a Aplicação:**
@@ -19,6 +19,7 @@ A aplicação foi desenhada para funcionar diretamente da consola.
 Ao executar "main.py", será apresentado um menu principal na consola. A navegação é feita através da introdução de números (ex: 1, 2, 3...) para escolher as opções.
 
 ![Fluxo da Consola](diagrama_fluxo_app.png)
+Figura 1 - Diagrama de fluxo do utilizador
 
 
 ### 3. Guia de Funcionalidades

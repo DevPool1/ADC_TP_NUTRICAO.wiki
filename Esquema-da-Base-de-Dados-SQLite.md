@@ -40,3 +40,9 @@ Tabela principal (CRUD) que liga um utilizador a um alimento que consumiu.
 | `data_registo` | TEXT | Data/Hora do registo (Formato ISO) |
 | `quantidade_gramas` | INTEGER | Quantidade consumida (ex: 150.0) |
 | `tipo_refeicao` | TEXT | (ex: "Pequeno-almoço", "Almoço", "Jantar") |
+
+--------------------------------------------------------------------------------------------------
+
+![Schema da base de dados](database_schema.png)
+
+Figura 2 - Esquema da base de dados
