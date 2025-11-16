@@ -19,8 +19,8 @@ Esta secção detalha as escolhas técnicas feitas para o desenvolvimento do Nut
 
 Para manter o código limpo e organizado, a aplicação é separada por responsabilidades (um padrão semelhante a *Model-View-Controller*):
 
-* **Controlador (`main.py`):** É o ponto de entrada que gere o estado da aplicação (ex: `user_logado`) e decide que menus mostrar ou que funções CRUD chamar.
-* **View (`menus.py`):** Responsável por **toda** a interação com o utilizador. Imprime os menus, recebe o `input()` e não contém lógica de negócio. (Este ficheiro foi criado na refatoração para limpar o `main.py`).
+* **(`main.py`):** É o ponto de entrada que gere o estado da aplicação (ex: `user_logado`) e decide que menus mostrar ou que funções CRUD chamar.
+* **(`menus.py`):** Responsável por **toda** a interação com o utilizador. .
 * **Model (CRUD e Classes):**
     * Os ficheiros `crud_alimentos.py`, `crud_login.py` e `crud_registos.py` contêm toda a lógica de negócio e as *queries* SQL, comunicando com a base de dados.
     * As classes `User` e `Admin` (`user.py`, `admin.py`) definem a estrutura dos dados (POO) e centralizam regras de negócio (como o cálculo do IMC ou a validação de dados de perfil).
@@ -30,3 +30,5 @@ Para uma visão detalhada da estrutura de pastas e da base de dados, consulta:
 
 * **Ver:** [Estrutura de Pastas do Projeto](./Estrutura-de-Pastas-do-Projeto)
 * **Ver:** [Esquema da Base de Dados (SQLite)](./Esquema-da-Base-de-Dados-SQLite)
+
+* **Logging (`logging_config.py`):** Configura o sistema de logging profissional da aplicação, que regista eventos em ficheiros (ex: `logs/nutriapp.log`) para depuração.

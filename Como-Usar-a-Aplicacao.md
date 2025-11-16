@@ -1,5 +1,3 @@
-Esta página serve como um guia de utilizador para correr e interagir com o NutriApp.
-
 ### 1. Instalação e Execução
 
 A aplicação foi desenhada para funcionar diretamente da consola.

@@ -38,7 +38,7 @@ Tabela principal (CRUD) que liga um utilizador a um alimento que consumiu.
 | `user_id` | INTEGER | Chave Estrangeira (liga a `users.user_id`) |
 | `alimento_id` | INTEGER | Chave Estrangeira (liga a `alimentos.alimento_id`) |
 | `data_registo` | TEXT | Data/Hora do registo (Formato ISO) |
-| `quantidade_gramas` | INTEGER | Quantidade consumida (ex: 150.0) |
+| `quantidade_gramas` | REAL | Quantidade consumida (ex: 150.0) |
 | `tipo_refeicao` | TEXT | (ex: "Pequeno-almoço", "Almoço", "Jantar") |
 
 --------------------------------------------------------------------------------------------------

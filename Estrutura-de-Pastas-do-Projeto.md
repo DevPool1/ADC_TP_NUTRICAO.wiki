@@ -8,7 +8,8 @@ Esta página detalha a estrutura de pastas do projeto, conforme recomendado para
 ├── src/ # Todo o código fonte Python 
 │ ├── init.py 
 │ ├── admin.py # Classe Admin
-│ ├── user.py # Classe User (lógica de perfil e IMC) 
+│ ├── user.py # Classe User (lógica de perfil e IMC)
+│ ├── logging_config.py # Configuração do sistema de logging 
 │ ├── crud_alimentos.py # Funções CRUD para a tabela 'alimentos' 
 │ ├── crud_login.py # Funções CRUD para 'users' (registo, login) 
 │ ├── crud_registos.py # Funções CRUD para 'registos_diarios' 
