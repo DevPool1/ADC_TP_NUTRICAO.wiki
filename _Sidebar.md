@@ -6,4 +6,4 @@
 * [Estrutura de Pastas do Projeto](./Estrutura-de-Pastas-do-Projeto)
 * [Esquema da Base de Dados (SQLite)](./Esquema-da-Base-de-Dados-SQLite)
 * [Fluxo de Trabalho Git](./Fluxo-de-Trabalho-Git)
-* [Backlog do Produto (User Stories)](./Backlog-do-Produto-(User-Stories))
+* [Backlog do Produto (User Stories)](./Backlog-do-produto)
