@@ -1,5 +1,3 @@
-# Equipa do Projeto
-
 Este projeto foi desenvolvido no âmbito da cadeira de Ambientes de Desenvolvimento Colaborativo.
 
 ### Membros

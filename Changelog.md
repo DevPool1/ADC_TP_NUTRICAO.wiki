@@ -1,5 +1,3 @@
-# Histórico de Versões (Changelog)
-
 Todas as alterações notáveis ao projeto NutriApp serão documentadas nesta página.
 
 ## [v1.1] - 2025-11-18
