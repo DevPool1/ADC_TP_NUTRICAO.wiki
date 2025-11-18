@@ -60,10 +60,11 @@ Vamos simular o registo de um almoço:
     * Escolhe a **Opção 0 (Voltar)**.
 5.  **Regista o Almoço:**
     * No menu principal, escolhe **Opção 1 (Registar Refeição)**.
-    * Seleciona o ID do "Peito de Frango" (ex: ID 5).
-    * Indica a quantidade: `150` (gramas).
     * Indica o tipo: `Almoço`.
-    * Repete o processo para o "Arroz Branco", indicando `100` gramas e "Almoço".
+    * Seleciona o ID do "Peito de Frango" (ex: ID 5).
+    * Indica a quantidade: `100` (gramas).
+    * Seleciona o ID do "Arroz" (ex: ID 4).
+    * Indica a quantidade: `90` (gramas).
 6.  **Vê o Resultado:**
     * Escolhe a **Opção 2 (Ver Diário)**.
     * Podes filtrar por data (ou deixar em branco para ver tudo).

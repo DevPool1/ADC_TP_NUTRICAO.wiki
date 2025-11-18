@@ -1,10 +1,24 @@
 ### 1. Ambiente de Desenvolvimento
 
-A aplicação é 100% Python e não requer bibliotecas externas para além do `sqlite3`.
+A aplicação é desenvolvida em Python. Embora o código principal use apenas bibliotecas nativas (`sqlite3`, `logging`), as ferramentas de documentação requerem dependências externas.
 
-1.  Clona o repositório.
-2.  Corre a aplicação diretamente: `python src/main.py`
-3.  A base de dados `data/nutricao.db` será criada automaticamente.
+*  **Clonar o repositório:**
+    ```bash
+    git clone <URL_DO_REPOSITORIO>
+    cd ADC_TP_NUTRICAO
+    ```
+
+*  **Instalar Dependências:**
+    É necessário instalar as bibliotecas para gerar a documentação e correr testes:
+    ```bash
+    pip install -r requirements.txt
+    ```
+
+*  **Executar a Aplicação:**
+    ```bash
+    python src/main.py
+    ```
+    A base de dados `data/nutricao.db` será criada automaticamente no primeiro arranque.
 
 ### 2. Estilo de Código (Code Style)
 

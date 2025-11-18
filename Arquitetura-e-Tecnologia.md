@@ -31,4 +31,4 @@ Para uma visão detalhada da estrutura de pastas e da base de dados, consulta:
 * **Ver:** [Estrutura de Pastas do Projeto](./Estrutura-de-Pastas-do-Projeto)
 * **Ver:** [Esquema da Base de Dados (SQLite)](./Esquema-da-Base-de-Dados-SQLite)
 
-* **Logging (`logging_config.py`):** Configura o sistema de logging profissional da aplicação, que regista eventos em ficheiros (ex: `logs/nutriapp.log`) para depuração.
+* **Logging (`logging_config.py`):** Sistema de auditoria silencioso. A aplicação regista todas as operações críticas e erros em ficheiros na pasta `logs/` (ex: `nutriapp.log`), sem poluir a interface de consola do utilizador.

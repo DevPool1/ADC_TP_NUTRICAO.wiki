@@ -25,13 +25,18 @@ Aqui podes ver todas as páginas de documentação do projeto.
 
 * **1. Visão Geral do Projeto**
     * [O que é o NutriApp?](./O-que-e-o-NutriApp)
+    * [Equipa do Projeto](./Equipa)
 * **2. Documentação Técnica**
     * [Arquitetura e Tecnologia](./Arquitetura-e-Tecnologia)
     * [Estrutura de Pastas do Projeto](./Estrutura-de-Pastas-do-Projeto)
     * [Esquema da Base de Dados (SQLite)](./Esquema-da-Base-de-Dados-SQLite)
+    * [Glossário](.\Glossario)
 * **3. Guias de Utilização**
     * [Como Usar a Aplicação](./Como-Usar-a-Aplicacao)
     * [Guia do Programador](./Guia-do-Programador)
+    * [Resolução de Problemas](./Resolucao-de-Problemas)
 * **4. Gestão do Projeto (ADC)**
     * [Fluxo de Trabalho Git](./Fluxo-de-Trabalho-Git)
     * [Backlog do Produto (User Stories)](./Backlog-do-Produto-(User-Stories))
+    * [Trabalho Futuro](./Trabalho-Futuro)
+    * [Change Logs](./Changelog)
